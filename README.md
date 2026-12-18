@@ -4,10 +4,14 @@
 
 **[在线试玩 · Play now](https://degeninbtc.github.io/cloudsea-blade-play/)**
 
+**[山海行 · Voyage](https://degeninbtc.github.io/cloudsea-blade-play/#sea)**　·　[实机同图 · Try the featured map](https://degeninbtc.github.io/cloudsea-blade-play/#sea=0000KUN-1)
+
 **[镇妖塔天榜 · Leaderboard](https://cloudsea-blade-tower.fragrantnook512.chatgpt.site/)**　·　[发起挑战](https://degeninbtc.github.io/cloudsea-blade-play/#tower)
 
 御剑穿过云海，与灵宠连闯三卷九境。每卷约两三分钟，手机竖屏打开即可游玩，电脑也可用鼠标或键盘。
 
+- **山海行**　点首页右侧飞鲲，选流派进入三境十二站。先点亮起的地点预览，再点「前往」。秘术蓄满后点底部中央，或按 F。首通解锁御鲲。每境可接天契，完成三种后解锁「沧溟」剑迹。
+- **寻音**　每境中路都有三枚音符。站进金圈接住其中两枚，即可集得一曲。结局取决于带到北冥的曲谱和你的选择。点击「分享同图」邀请好友体验相同的地图和难度。山海行独立自动保存，支持云档。
 - 左右拖动自动出剑，正对敌人能提升伤害。灵宠收集远处掉落，亲自拾取获得双倍剑意。
 - 灵闪按钮亮金时按下可反击。停在双生符中择一取符，首领护体时停在金印中破阵。带 ✦ 的功法能触发共鸣。
 - **问剑台**　在「关卡」点任一首领，选一套共鸣直接试剑，挑战 45 秒内获胜、完美灵闪和无伤。每 9 星解锁一种剑迹。
@@ -18,6 +22,8 @@
 - **云存档**　点「存档 → 云存档」开启加密同步，也可以只用本机存档。换设备时选择「已有恢复码」，核对进度再还原。恢复码相当于密码，妥善保管，切勿随战书转发。可以在云档设置隐藏排名、退出或删除账号。
 
 ## English
+
+**Voyage** · Tap the flying whale, choose a school and chart a path through 12 stops. Tap the bottom center or press F to cast your art. Evolve it after the first guardian. Stand inside two of the three golden circles in each Echo battle for a song. Songs open new endings. Win to unlock the Kun school. Share a map link for a friend to play the same seed and difficulty. Voyage has its own autosave and supports cloud sync.
 
 Select **English** in the upper left. Drag sideways to fly and attack automatically. Pick a spirit pet, collect jade, and choose a new gift every 10 to 12 seconds. Each of the three chapters has three bosses. Blink when the button glows gold to counter an attack. Try the Tower for a daily boss rush.
 
