@@ -4,6 +4,8 @@
 
 **[在线试玩 · Play now](https://degeninbtc.github.io/cloudsea-blade-play/)**
 
+**[实时斗剑 · Live 1v1](https://degeninbtc.github.io/cloudsea-blade-play/#live)**　·　随机匹配或邀请好友，免登录
+
 **[镜湖斗剑 · Mirror Lake](https://degeninbtc.github.io/cloudsea-blade-play/#mirror)**　·　[挑战视频里的最后五秒](https://degeninbtc.github.io/cloudsea-blade-play/#challenge)　·　[今日擂](https://degeninbtc.github.io/cloudsea-blade-play/#daily)　·　[镜湖擂榜](https://cloudsea-blade-tower.fragrantnook512.chatgpt.site/?view=mirror)
 
 **[山海行 · Voyage](https://degeninbtc.github.io/cloudsea-blade-play/#sea)**　·　[实机同图 · Try the featured map](https://degeninbtc.github.io/cloudsea-blade-play/#sea=0000KUN-1)
@@ -12,6 +14,8 @@
 
 御剑穿过云海，与灵宠连闯三卷九境。每卷约两三分钟，手机竖屏打开即可游玩，电脑也可用鼠标或键盘。
 
+- **实时斗剑**　选绝招后点「随机匹配」等另一名在线玩家，或在「邀请好友」选剑境、创建房间。好友可扫码、打开链接确认，或输入八位房间码。邀请 5 分钟有效，先加入者占位。双方准备后同步倒数，各自在下方操作，30 秒内得分高者胜。可互邀再战、看回放。无需账号，同等属性，不计排名。
+- **对战连接**　实战不能暂停。短时中断可在原标签页重连，开战后连续断线 10 秒判负。服务器临时保留对局配置及操作，双方可回看本局。没有公开发布。房间码仅分享给想约战的好友。
 - **镜湖斗剑**　点首页左侧交错的双剑。每场 30 秒，横滑换路，踩金符蓄招，亮金时点架剑反击。绝招冷却剩 0.6 秒可提前点按，暂停会取消蓄势。初会和破境共十二场，可得六套衣装。集齐 12、24、36 星解锁剑魄。
 - **改写战局**　回放时拖动进度，点「改写战局」接手下方剑影。或在「残局」直接挑战最后 5 秒、8 秒、10 秒。残局记录独立保存。
 - **剑帖**　结算后复制链接，好友可以看回放或迎战本次剑影。双方各自游玩，链接含操作和对局配置。键盘用 1 到 5 换路、Shift 架剑、空格出绝招。
@@ -28,6 +32,10 @@
 - **云存档**　点「存档 → 云存档」开启加密同步，也可以只用本机存档。换设备时选择「已有恢复码」，核对进度再还原。恢复码相当于密码，妥善保管，切勿随战书转发。可以在云档设置隐藏排名、退出或删除账号。
 
 ## English
+
+**[Live 1v1](https://degeninbtc.github.io/cloudsea-blade-play/#live)** · Pick a skill and tap Find a rival to meet a real player. Or choose Invite friend, set the arena and share a five-minute QR code, link or room code. Both players must ready up. You play from the bottom. Score more in 30 seconds, watch the replay or offer a rematch.
+
+Live duels use equal stats, require no account and stay off public boards. No pause. Reconnect in the same tab within 10 seconds to avoid a forfeit. The server temporarily holds inputs and room settings to sync and score each duel. Both players can replay it.
 
 **[Mirror Lake](https://degeninbtc.github.io/cloudsea-blade-play/#mirror)** · Swipe between five lanes, stand on golden seals and tap Guard on gold to counter. Outscore a rival in 30 seconds. Win robes and collect 36 stars across 12 duels. Press 1–5 to change lanes, Shift to guard and Space to cast. Queue a skill up to 0.6s early. Pausing cancels the queue.
 
