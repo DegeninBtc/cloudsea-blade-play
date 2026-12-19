@@ -1,8 +1,10 @@
-# 云海问剑 · Cloudsea Blade
+# 云海问剑 · Cloudsea Blade 7.2
 
 [![云海问剑](cover.jpg)](https://degeninbtc.github.io/cloudsea-blade-play/)
 
 **[在线试玩 · Play now](https://degeninbtc.github.io/cloudsea-blade-play/)**
+
+**剑势与雷火**　点「关卡」里的九尾灵狐，选「雷火焚天」并开始试剑。折返穿过狐火，灵闪亮金时反击，剑意满后引动万剑归宗。暴击有交叉剑痕，护罩挡下的飞剑只激起一弯金光。开启系统「减少动态效果」可减弱震动与残影。
 
 **御剑与机缘**　点「踏入仙途」，左右拖动，留意剑修倾身、出剑和灵闪的动作。约十秒后，底部出现三枚玉简。轻点一枚或按 1–3 即可边走边学。长按玉简、点「细看」或按 G 暂停比较，收起后继续战斗。每境最多可留三次机缘，打完首领再选也可以。
 
@@ -34,6 +36,8 @@
 - **云存档**　点「存档 → 云存档」开启加密同步，也可以只用本机存档。换设备时选择「已有恢复码」，核对进度再还原。恢复码相当于密码，妥善保管，切勿随战书转发。可以在云档设置隐藏排名、退出或删除账号。
 
 ## English
+
+**Try Thunderfire** · Open Stages, tap the first boss, select Thunderfire and tap Duel. Blink on gold to counter, then unleash Blade Rain at full Focus. Critical hits leave crossed sword marks. A golden arc on a shield means a shot was blocked. Turn on reduced motion in your system settings for less shake and fewer afterimages.
 
 **Story** · Tap Begin and drag to steer. Watch the guardian wind up before each strike. Tap a gift between your skill buttons or press 1–3 to learn it while moving. Hold a gift, tap Details or press G to pause and compare. Up to three picks can wait until the boss falls.
 
