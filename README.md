@@ -4,6 +4,8 @@
 
 **[在线试玩 · Play now](https://degeninbtc.github.io/cloudsea-blade-play/)**
 
+**御剑与机缘**　点「踏入仙途」，左右拖动，留意剑修倾身、出剑和灵闪的动作。约十秒后，底部出现三枚玉简。轻点一枚或按 1–3 即可边走边学。长按玉简、点「细看」或按 G 暂停比较，收起后继续战斗。每境最多可留三次机缘，打完首领再选也可以。
+
 **[实时斗剑 · Live 1v1](https://degeninbtc.github.io/cloudsea-blade-play/#live)**　·　随机匹配或邀请好友，免登录
 
 **[镜湖斗剑 · Mirror Lake](https://degeninbtc.github.io/cloudsea-blade-play/#mirror)**　·　[挑战视频里的最后五秒](https://degeninbtc.github.io/cloudsea-blade-play/#challenge)　·　[今日擂](https://degeninbtc.github.io/cloudsea-blade-play/#daily)　·　[镜湖擂榜](https://cloudsea-blade-tower.fragrantnook512.chatgpt.site/?view=mirror)
@@ -32,6 +34,8 @@
 - **云存档**　点「存档 → 云存档」开启加密同步，也可以只用本机存档。换设备时选择「已有恢复码」，核对进度再还原。恢复码相当于密码，妥善保管，切勿随战书转发。可以在云档设置隐藏排名、退出或删除账号。
 
 ## English
+
+**Story** · Tap Begin and drag to steer. Watch the guardian wind up before each strike. Tap a gift between your skill buttons or press 1–3 to learn it while moving. Hold a gift, tap Details or press G to pause and compare. Up to three picks can wait until the boss falls.
 
 **[Live 1v1](https://degeninbtc.github.io/cloudsea-blade-play/#live)** · Pick a skill and tap Find a rival to meet a real player. Or choose Invite friend, set the arena and share a five-minute QR code, link or room code. Both players must ready up. You play from the bottom. Score more in 30 seconds, watch the replay or offer a rematch.
 
