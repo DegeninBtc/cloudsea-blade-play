@@ -12,7 +12,7 @@
 
 御剑穿过云海，与灵宠连闯三卷九境。每卷约两三分钟，手机竖屏打开即可游玩，电脑也可用鼠标或键盘。
 
-- **镜湖斗剑**　点首页左侧交错的双剑。每场 30 秒，横滑换路，踩金符蓄招，亮金时点架剑反击。初会和破境共十二场，可得六套衣装。集齐 12、24、36 星解锁剑魄。
+- **镜湖斗剑**　点首页左侧交错的双剑。每场 30 秒，横滑换路，踩金符蓄招，亮金时点架剑反击。绝招冷却剩 0.6 秒可提前点按，暂停会取消蓄势。初会和破境共十二场，可得六套衣装。集齐 12、24、36 星解锁剑魄。
 - **改写战局**　回放时拖动进度，点「改写战局」接手下方剑影。或在「残局」直接挑战最后 5 秒、8 秒、10 秒。残局记录独立保存。
 - **剑帖**　结算后复制链接，好友可以看回放或迎战本次剑影。双方各自游玩，链接含操作和对局配置。键盘用 1 到 5 换路、Shift 架剑、空格出绝招。
 - **今日擂**　北京时间零点更换对手。胜出后可选择公开上榜，再确认发布。服务器复算每一局。可撤回，已被他人保存的回放仍可播放。剑帖与擂榜均支持游客观战。
@@ -29,7 +29,7 @@
 
 ## English
 
-**[Mirror Lake](https://degeninbtc.github.io/cloudsea-blade-play/#mirror)** · Swipe between five lanes, stand on golden seals and tap Guard on gold to counter. Outscore a rival in 30 seconds. Win robes and collect 36 stars across 12 duels. Press 1–5 to change lanes, Shift to guard and Space to cast.
+**[Mirror Lake](https://degeninbtc.github.io/cloudsea-blade-play/#mirror)** · Swipe between five lanes, stand on golden seals and tap Guard on gold to counter. Outscore a rival in 30 seconds. Win robes and collect 36 stars across 12 duels. Press 1–5 to change lanes, Shift to guard and Space to cast. Queue a skill up to 0.6s early. Pausing cancels the queue.
 
 **[Try the last five seconds](https://degeninbtc.github.io/cloudsea-blade-play/#challenge)** · Take over a losing duel. You can also practice from a point in a replay, or send a letter for a friend to watch or face your recorded moves asynchronously.
 
