@@ -1,8 +1,14 @@
-# 云海问剑 · Cloudsea Blade 7.2
+# 云海问剑 · Cloudsea Blade 8.0
 
 [![云海问剑](cover.jpg)](https://degeninbtc.github.io/cloudsea-blade-play/)
 
 **[在线试玩 · Play now](https://degeninbtc.github.io/cloudsea-blade-play/)**
+
+**[剑墟 · 归锋 / Blade Rift](https://degeninbtc.github.io/cloudsea-blade-play/#rift)**　左右拖动，剑路穿过阵眼亮金时，点「收剑」或按 F。飞剑沿线返回，可斩敌、截弹，破阵还能打断首领蓄势。想单手操作就打开「松手收剑」。试剑台可反复练习，不占存档。
+
+从藏锋、逐风、护心中选一门剑诀，闯过松岚剑林、烛影渡和葬星台。第三关可以分两次破阵，也能找准位置一剑双破。首通解锁「星阙」剑迹和劫境。劫境中，红线预告上次通关的收剑路线，收剑截下两道赤影可补一剑。劫境通关再得「绯烬」剑迹。剑墟可单独续玩。
+
+**[剑影帖 · 30 秒挑战 1120 分](https://degeninbtc.github.io/cloudsea-blade-play/#echo=0gt1es0wn0yw0fh0rz1h512b-1120)**　把通关时的八次收剑变成一道挑战。每式只有一次机会，剑路变金时收剑，等红色飞剑出鞘再收还能截影得分。破五阵就算过关，最后三式要同时点亮两个阵眼。点「制帖」可保存扫码图，朋友打开后能挑战同一组剑路。剑帖只带落点、剑数和可选目标分，成绩只供切磋，不计入天榜。
 
 **剑势与雷火**　点「关卡」里的九尾灵狐，选「雷火焚天」并开始试剑。折返穿过狐火，灵闪亮金时反击，剑意满后引动万剑归宗。暴击有交叉剑痕，护罩挡下的飞剑只激起一弯金光。开启系统「减少动态效果」可减弱震动与残影。
 
@@ -36,6 +42,12 @@
 - **云存档**　点「存档 → 云存档」开启加密同步，也可以只用本机存档。换设备时选择「已有恢复码」，核对进度再还原。恢复码相当于密码，妥善保管，切勿随战书转发。可以在云档设置隐藏排名、退出或删除账号。
 
 ## English
+
+**[Blade Rift](https://degeninbtc.github.io/cloudsea-blade-play/#rift)** · Drag or use A / D to line up a seal. Tap Recall or press F when the path turns gold. Returning blades cut through foes and shots. Turn on Release to play with one thumb. Practice is untimed and leaves your save untouched.
+
+Choose Edge, Gale or Ward and face three guardians. Align both seals in the last stage to score a Twin Break. Clear all three for the Starwake trail and Trial. In Trial, red fans retrace up to eight Recalls per stage from your last clear. Cut two red blades to regain one blade. Win Trial for Red Echo. The Rift uses its own checkpoint.
+
+**[Echo Scroll · Beat 1120 in 30 seconds](https://degeninbtc.github.io/cloudsea-blade-play/#echo=0gt1es0wn0yw0fh0rz1h512b-1120)** · Your last clear becomes an eight-wave challenge. Recall once per wave. Break five seals to win, line up both seals for the last three waves and intercept red blades for bonus points. Tap Card to save a scannable invite. The link carries only fan positions, blade counts and an optional target. Scrolls are unranked.
 
 **Try Thunderfire** · Open Stages, tap the first boss, select Thunderfire and tap Duel. Blink on gold to counter, then unleash Blade Rain at full Focus. Critical hits leave crossed sword marks. A golden arc on a shield means a shot was blocked. Turn on reduced motion in your system settings for less shake and fewer afterimages.
 
